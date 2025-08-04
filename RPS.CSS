@@ -1,0 +1,64 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+h1{
+    background-color: rgb(2, 2, 46);
+    color: white;
+    text-align: center;
+    height: 5rem;/*this is for giving the height of block*/
+    line-height: 5rem;/* for the text will bw in center vertically*/
+}
+.choice{
+    height: 165px;
+    width: 165px;
+    border-radius: 30%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.choice:hover{
+    /*opacity:0.5;it will use to make the content blurr the image to confirm the pointed place*/
+    cursor: pointer;/*to make a cursor as a pointer on particular choice*/
+    background-color: rgb(2, 2, 22);
+}
+img{
+     height: 150px;
+    width: 150px;
+    object-fit: cover;
+    border-radius: 30%;
+}
+.choices{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+    margin-top: 5rem;
+}
+.score-board{
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ font-size: 2rem;
+ margin-top: 3rem;
+ gap: 3rem;
+}
+#user-score,#comp-score{
+    font-size: 4rem;
+}
+.msg-container{
+    margin-top: 5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#msg{
+    
+    background-color: rgb(1, 1, 12);
+    color: aliceblue;
+   font-size: 2rem;
+   display: inline;
+   padding: 1rem;
+   border-radius: 1rem;
+}
